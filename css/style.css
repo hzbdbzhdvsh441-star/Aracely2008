@@ -1,0 +1,209 @@
+/* General body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #3b0066, #6a0dad); /* Morado oscuro a morado medio */
+  color: #f2e6ff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header y Footer */
+.main-header,
+.main-footer {
+  background-color: #ffffff;
+  color: #5a00a0;
+  padding: 10px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-bottom: 3px solid #7b1fa2;
+}
+
+.main-header h2,
+.main-header p,
+.main-footer p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.main-header h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #4b0082; /* Indigo */
+}
+
+.main-header p {
+  font-style: italic;
+}
+
+.main-footer {
+  font-size: 0.9rem;
+  margin-top: 30px;
+  border-top: 3px solid #7b1fa2;
+}
+
+.main-footer a {
+  color: #6a0dad;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-footer a:hover {
+  color: #4b0082;
+}
+
+/* Container */
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card principal */
+.card {
+  background: linear-gradient(135deg, #820071, #7b1fa2);
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  color: #f3e5f5;
+  text-shadow: 0 0 6px rgba(128, 0, 255, 0.6);
+  width: 100%;
+  max-width: 720px;
+  box-sizing: border-box;
+}
+
+/* Sombrero de graduación */
+.graduation-hat {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Título principal */
+h1 {
+  color: #d1b3ff;
+  text-shadow: 0 0 12px #a64dff;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Párrafo */
+p {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+/* Pregunta */
+.question {
+  margin: 20px 0;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+/* Inputs y selects */
+input,
+select {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 10px #9b30ff;
+}
+
+/* Botones */
+button {
+  background-color: #7b1fa2;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-size: 1.1rem;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #9b30ff;
+  transform: scale(1.03);
+}
+
+/* Feedback */
+.feedback {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.correct {
+  background-color: #ff9dff;
+  color: #2e2e2e;
+}
+
+.incorrect {
+  background-color: #ff8a8a;
+  color: #2e2e2e;
+}
+
+/* Resultado final */
+#result {
+  margin-top: 30px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+  color: #d1b3ff;
+  text-shadow: 0 0 8px #a64dff;
+}
+
+/* Responsive para móviles */
+@media screen and (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .question {
+    font-size: 1.1rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+
+  .main-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .main-footer {
+    font-size: 0.85rem;
+  }
+}
